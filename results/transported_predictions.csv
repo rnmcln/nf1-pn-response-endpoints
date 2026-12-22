@@ -1,7 +1,13 @@
-source,window,model,predicted_pct,lo,hi,observed,observed_pct,pred_int_lo,pred_int_hi,prob_at_or_below_observed
-selumetinib (NCI adult trial),confirmed by cycle 16,ratio,26.2626,14.8145,40.589,14,19.7183,11.2676,43.662,0.2444
-selumetinib (NCI adult trial),confirmed by cycle 16,conditional,28.6339,17.5457,43.9785,14,19.7183,14.0845,47.8873,0.1381
-selumetinib (NCI adult trial),any time,ratio,42.4242,28.3766,59.5365,17,23.9437,25.3521,63.3803,0.0242
-selumetinib (NCI adult trial),any time,conditional,42.6349,29.4588,57.8664,17,23.9437,25.3521,61.9718,0.0191
-mirdametinib (ReNeu adults),confirmed by cycle 16,ratio,24.9037,13.6058,42.2785,14,19.7183,9.8592,45.0704,0.3036
-mirdametinib (ReNeu adults),any time,ratio,35.1581,21.0905,57.5292,17,23.9437,18.3099,60.5634,0.1313
+source,cycles,model,predicted_pct,lo,hi,observed,observed_pct,prob_at_or_below_observed
+NCI adult trial,12,ratio,20.202,10.6006,33.9681,10,14.0845,0.2224
+NCI adult trial,12,conditional,23.3836,13.5743,39.5275,10,14.0845,0.0978
+NCI adult trial,16,ratio,26.2626,15.1026,41.2495,14,19.7183,0.234
+NCI adult trial,16,conditional,28.6339,17.7785,44.404,14,19.7183,0.1327
+NCI adult trial,24,ratio,34.3434,21.446,50.3295,17,23.9437,0.1346
+NCI adult trial,24,conditional,35.6344,23.4691,50.8644,17,23.9437,0.0904
+NCI adult trial,data cutoff,ratio,42.4242,28.1071,59.1138,17,23.9437,0.0269
+NCI adult trial,data cutoff,conditional,42.6349,29.2046,57.4263,17,23.9437,0.0203
+"NCI adult trial, participant 29 alternative",12,ratio,18.1818,9.1642,31.5721,10,14.0845,0.3082
+ReNeu adults,12,ratio,19.044,9.8357,34.3071,10,14.0845,0.2746
+ReNeu adults,16,ratio,24.9037,13.7468,42.7,14,19.7183,0.2947
+ReNeu adults,24,ratio,35.1581,20.7663,57.1619,17,23.9437,0.1393

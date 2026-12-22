@@ -1,0 +1,31 @@
+a,b,after_cycles,assumption_for_b,mean_a_unscanned_for_no_difference
+ReNeu adults,KOMET selumetinib,4,same as scanned,19.68
+ReNeu adults,KOMET selumetinib,4,no change,24.61
+ReNeu adults,KOMET selumetinib,8,same as scanned,15.81
+ReNeu adults,KOMET selumetinib,8,no change,21.09
+ReNeu adults,KOMET selumetinib,12,same as scanned,6.25
+ReNeu adults,KOMET selumetinib,12,no change,10.93
+ReNeu adults,KOMET selumetinib,16,same as scanned,2.71
+ReNeu adults,KOMET selumetinib,16,no change,10.56
+ReNeu adults,KOMET selumetinib,20,same as scanned,5.64
+ReNeu adults,KOMET selumetinib,20,no change,13.3
+ReNeu adults,KOMET selumetinib,24,same as scanned,6.79
+ReNeu adults,KOMET selumetinib,24,no change,15.16
+SPRINT,KOMET selumetinib,4,same as scanned,148.48
+SPRINT,KOMET selumetinib,4,no change,167.61
+SPRINT,KOMET selumetinib,8,same as scanned,70.21
+SPRINT,KOMET selumetinib,8,no change,83.86
+SPRINT,KOMET selumetinib,12,same as scanned,57.55
+SPRINT,KOMET selumetinib,12,no change,70.8
+SPRINT,KOMET selumetinib,16,same as scanned,24.75
+SPRINT,KOMET selumetinib,16,no change,45.05
+SPRINT,KOMET selumetinib,20,same as scanned,9.88
+SPRINT,KOMET selumetinib,20,no change,24.11
+SPRINT,KOMET selumetinib,24,same as scanned,6.4
+SPRINT,KOMET selumetinib,24,no change,19.93
+KOMET selumetinib,KOMET placebo,4,same as scanned,104.32
+KOMET selumetinib,KOMET placebo,4,no change,102.51
+KOMET selumetinib,KOMET placebo,8,same as scanned,66.84
+KOMET selumetinib,KOMET placebo,8,no change,65.31
+KOMET selumetinib,KOMET placebo,12,same as scanned,33.95
+KOMET selumetinib,KOMET placebo,12,no change,34.6

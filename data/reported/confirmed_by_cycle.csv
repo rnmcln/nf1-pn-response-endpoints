@@ -1,0 +1,16 @@
+study,population,reader,cycles,x,n,basis,source
+SPRINT,children,investigator,12,24,50,onset by visit; confirmation at the next scheduled scan,EMA/549867/2021 Figure 11
+SPRINT,children,investigator,16,32,50,onset by visit; confirmation at the next scheduled scan,EMA/549867/2021 Figure 11
+SPRINT,children,investigator,24,33,50,onset by visit; confirmation at the next scheduled scan,EMA/549867/2021 Figure 11
+NCI adult trial,adults,investigator,12,10,33,participant plots,Gross 2025 Figure 2 and Extended Data Figure 3
+NCI adult trial,adults,investigator,16,13,33,participant plots,Gross 2025 Figure 2 and Extended Data Figure 3
+NCI adult trial,adults,investigator,24,17,33,participant plots,Gross 2025 Figure 2 and Extended Data Figure 3
+KOMET,adults,central,12,10,71,participant plot (swimmer),Chen 2025 Figure 2A
+KOMET,adults,central,16,14,71,reported,EMEA/H/C/005244/X/0018/G Table 18
+KOMET,adults,central,24,17,71,onset by cycle 20; confirmation at the next scheduled scan,G-BA dossier selumetinib Annex 4-I Figure 14.2.8.4
+ReNeu,children,central,12,18,56,participant plot; nearest scheduled visit,Moertel 2025 Figure 1
+ReNeu,children,central,16,24,56,participant plot; nearest scheduled visit,Moertel 2025 Figure 1
+ReNeu,children,central,24,29,56,reported,EMA/CHMP/86925/2025 Table 21
+ReNeu,adults,central,12,13,58,participant plot; nearest scheduled visit,Moertel 2025 Figure 1
+ReNeu,adults,central,16,17,58,participant plot; nearest scheduled visit,Moertel 2025 Figure 1
+ReNeu,adults,central,24,24,58,reported,EMA/CHMP/86925/2025 Table 21

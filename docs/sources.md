@@ -12,7 +12,10 @@ Source PDFs are not redistributed.
 | G-BA dossier 964 | Selumetinib, children, Module 4A, 30 June 2023. https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/964/ |
 | G-BA dossier 1283 | Selumetinib, adults, Module 4B and Annex 4-I, 14 November 2025. https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1283/ |
 | G-BA dossier 1268 | Mirdametinib, Module 4A and Annex 4-G, 30 September 2025. https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1268/ |
-| Gross 2020 | SPRINT. doi:10.1056/NEJMoa1912735 |
+| AstraZeneca CSR addendum | KOMET, synopsis of clinical study report addendum 1 (final analysis), 26 June 2025. AstraZeneca clinical trials website |
+| KOMET protocol | https://clinicaltrials.gov/study/NCT04924608 (protocol version 4.0) |
+| Gross 2020 | SPRINT phase 2. doi:10.1056/NEJMoa1912735 |
+| Dombi 2016 | SPRINT phase 1. doi:10.1056/NEJMoa1605943 |
 | Gross 2025 | NCI adult trial. doi:10.1038/s41591-024-03361-4 |
 | Chen 2025 | KOMET. doi:10.1016/S0140-6736(25)00986-9 |
 | Chen 2026 | KOMET final analysis, abstract. doi:10.1200/JCO.2026.44.16_suppl.3110 |

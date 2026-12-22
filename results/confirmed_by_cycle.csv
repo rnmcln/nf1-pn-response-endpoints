@@ -1,0 +1,16 @@
+study,population,reader,cycles,x,n,pct,lo,hi,basis
+SPRINT,children,investigator,12,24,50,48.0,33.66,62.58,onset by visit; confirmation at the next scheduled scan
+SPRINT,children,investigator,16,32,50,64.0,49.19,77.08,onset by visit; confirmation at the next scheduled scan
+SPRINT,children,investigator,24,33,50,66.0,51.23,78.79,onset by visit; confirmation at the next scheduled scan
+NCI adult trial,adults,investigator,12,10,33,30.3,15.59,48.71,participant plots
+NCI adult trial,adults,investigator,16,13,33,39.39,22.91,57.86,participant plots
+NCI adult trial,adults,investigator,24,17,33,51.52,33.54,69.2,participant plots
+KOMET,adults,central,12,10,71,14.08,6.97,24.38,participant plot (swimmer)
+KOMET,adults,central,16,14,71,19.72,11.22,30.86,reported
+KOMET,adults,central,24,17,71,23.94,14.61,35.54,onset by cycle 20; confirmation at the next scheduled scan
+ReNeu,children,central,12,18,56,32.14,20.29,45.96,participant plot; nearest scheduled visit
+ReNeu,children,central,16,24,56,42.86,29.71,56.78,participant plot; nearest scheduled visit
+ReNeu,children,central,24,29,56,51.79,38.03,65.34,reported
+ReNeu,adults,central,12,13,58,22.41,12.51,35.27,participant plot; nearest scheduled visit
+ReNeu,adults,central,16,17,58,29.31,18.09,42.73,participant plot; nearest scheduled visit
+ReNeu,adults,central,24,24,58,41.38,28.6,55.07,reported

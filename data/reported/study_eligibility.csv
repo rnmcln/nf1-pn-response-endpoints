@@ -7,9 +7,9 @@ NF106,NCT02096471,mirdametinib,16-39 y,single arm phase 2,included,main comparis
 Korean phase 2,KCT0003700,selumetinib,children and adults,single arm phase 2,included,external comparison: both age groups in one protocol; institutional reader
 Chinese phase 1,NCT04590235,selumetinib,children and adults,single arm phase 1,included,external comparison: both age groups and both reader types in one protocol
 Japanese phase 1,NCT04495127,selumetinib,children,single arm phase 1,included,external comparison: central review only
-SPRINT phase 1,NCT01362803,selumetinib,children,dose finding,excluded,superseded by phase 2; no second read
+SPRINT phase 1,NCT01362803,selumetinib,children 3-18 y,dose finding (20 to 30 mg/m2),included,external comparison: separate cohort of 24 children; NCI reader only
 SPRINT phase 2 stratum 2,NCT01362803,selumetinib,children,single arm phase 2,excluded,asymptomatic tumours
-SPRINKLE,NCT05309668,selumetinib granules,children 1-6 y,single arm phase 1/2,excluded,pharmacokinetic and safety primary endpoints; different formulation
+SPRINKLE,NCT05309668,selumetinib granules,children 1-6 y,single arm phase 1/2,excluded,granule formulation; response not a primary endpoint
 Food-effect study,NCT05101148,selumetinib,adolescents,phase 1,excluded,no eligible response endpoint
 TRAM-01 and NCT02124772,NCT03363217; NCT02124772,trametinib,children,single arm,excluded,other agent
 Trametinib in adults,NCT03741101,trametinib,adults,single arm phase 2,excluded,other agent

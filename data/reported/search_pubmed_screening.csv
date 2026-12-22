@@ -79,5 +79,5 @@ pmid,decision,reason
 31141829,excluded,"Case report, case series or retrospective cohort"
 29055717,excluded,Preclinical study
 28089105,excluded,News item
-28029918,excluded,Dose-finding phase 1 of selumetinib in children; superseded by SPRINT phase 2 and not read in duplicate
+28029918,included,SPRINT phase 1
 26840085,excluded,Preclinical study

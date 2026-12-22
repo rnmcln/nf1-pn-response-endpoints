@@ -1,0 +1,91 @@
+a,b,after_cycles,unscanned_a,unscanned_b,assumption,mean_a,mean_b,diff
+ReNeu adults,KOMET selumetinib,4,9,7,same as scanned,-12.8,-7.76,-5.04
+ReNeu adults,KOMET selumetinib,4,9,7,half the change of scanned,-11.81,-7.38,-4.43
+ReNeu adults,KOMET selumetinib,4,9,7,no change,-10.81,-6.99,-3.82
+ReNeu adults,KOMET selumetinib,4,9,7,20% growth,-7.71,-5.02,-2.69
+ReNeu adults,KOMET selumetinib,4,9,7,"first group no change, second same as scanned",-10.81,-7.76,-3.05
+ReNeu adults,KOMET selumetinib,4,9,7,"first group same as scanned, second no change",-12.8,-6.99,-5.81
+ReNeu adults,KOMET selumetinib,8,15,11,same as scanned,-17.4,-8.81,-8.59
+ReNeu adults,KOMET selumetinib,8,15,11,half the change of scanned,-15.15,-8.13,-7.02
+ReNeu adults,KOMET selumetinib,8,15,11,no change,-12.9,-7.45,-5.45
+ReNeu adults,KOMET selumetinib,8,15,11,20% growth,-7.73,-4.35,-3.38
+ReNeu adults,KOMET selumetinib,8,15,11,"first group no change, second same as scanned",-12.9,-8.81,-4.09
+ReNeu adults,KOMET selumetinib,8,15,11,"first group same as scanned, second no change",-17.4,-7.45,-9.95
+ReNeu adults,KOMET selumetinib,12,23,14,same as scanned,-19.7,-9.41,-10.29
+ReNeu adults,KOMET selumetinib,12,23,14,half the change of scanned,-15.79,-8.48,-7.31
+ReNeu adults,KOMET selumetinib,12,23,14,no change,-11.89,-7.55,-4.33
+ReNeu adults,KOMET selumetinib,12,23,14,20% growth,-3.96,-3.61,-0.35
+ReNeu adults,KOMET selumetinib,12,23,14,"first group no change, second same as scanned",-11.89,-9.41,-2.48
+ReNeu adults,KOMET selumetinib,12,23,14,"first group same as scanned, second no change",-19.7,-7.55,-12.15
+ReNeu adults,KOMET selumetinib,16,27,19,same as scanned,-27.9,-13.65,-14.25
+ReNeu adults,KOMET selumetinib,16,27,19,half the change of scanned,-21.41,-11.82,-9.58
+ReNeu adults,KOMET selumetinib,16,27,19,no change,-14.91,-10.0,-4.91
+ReNeu adults,KOMET selumetinib,16,27,19,20% growth,-5.6,-4.65,-0.96
+ReNeu adults,KOMET selumetinib,16,27,19,"first group no change, second same as scanned",-14.91,-13.65,-1.26
+ReNeu adults,KOMET selumetinib,16,27,19,"first group same as scanned, second no change",-27.9,-10.0,-17.9
+ReNeu adults,KOMET selumetinib,20,28,19,same as scanned,-32.0,-13.83,-18.17
+ReNeu adults,KOMET selumetinib,20,28,19,half the change of scanned,-24.28,-11.98,-12.3
+ReNeu adults,KOMET selumetinib,20,28,19,no change,-16.55,-10.13,-6.42
+ReNeu adults,KOMET selumetinib,20,28,19,20% growth,-6.9,-4.78,-2.12
+ReNeu adults,KOMET selumetinib,20,28,19,"first group no change, second same as scanned",-16.55,-13.83,-2.72
+ReNeu adults,KOMET selumetinib,20,28,19,"first group same as scanned, second no change",-32.0,-10.13,-21.87
+ReNeu adults,KOMET selumetinib,24,30,21,same as scanned,-37.6,-14.64,-22.96
+ReNeu adults,KOMET selumetinib,24,30,21,half the change of scanned,-27.88,-12.47,-15.4
+ReNeu adults,KOMET selumetinib,24,30,21,no change,-18.15,-10.31,-7.84
+ReNeu adults,KOMET selumetinib,24,30,21,20% growth,-7.81,-4.39,-3.41
+ReNeu adults,KOMET selumetinib,24,30,21,"first group no change, second same as scanned",-18.15,-14.64,-3.51
+ReNeu adults,KOMET selumetinib,24,30,21,"first group same as scanned, second no change",-37.6,-10.31,-27.29
+SPRINT,KOMET selumetinib,4,2,7,same as scanned,-14.27,-7.76,-6.51
+SPRINT,KOMET selumetinib,4,2,7,half the change of scanned,-13.98,-7.38,-6.61
+SPRINT,KOMET selumetinib,4,2,7,no change,-13.7,-6.99,-6.7
+SPRINT,KOMET selumetinib,4,2,7,20% growth,-12.9,-5.02,-7.88
+SPRINT,KOMET selumetinib,4,2,7,"first group no change, second same as scanned",-13.7,-7.76,-5.94
+SPRINT,KOMET selumetinib,4,2,7,"first group same as scanned, second no change",-14.27,-6.99,-7.28
+SPRINT,KOMET selumetinib,8,5,11,same as scanned,-17.59,-8.81,-8.78
+SPRINT,KOMET selumetinib,8,5,11,half the change of scanned,-16.71,-8.13,-8.58
+SPRINT,KOMET selumetinib,8,5,11,no change,-15.83,-7.45,-8.39
+SPRINT,KOMET selumetinib,8,5,11,20% growth,-13.83,-4.35,-9.48
+SPRINT,KOMET selumetinib,8,5,11,"first group no change, second same as scanned",-15.83,-8.81,-7.02
+SPRINT,KOMET selumetinib,8,5,11,"first group same as scanned, second no change",-17.59,-7.45,-10.14
+SPRINT,KOMET selumetinib,12,7,14,same as scanned,-20.31,-9.41,-10.9
+SPRINT,KOMET selumetinib,12,7,14,half the change of scanned,-18.89,-8.48,-10.41
+SPRINT,KOMET selumetinib,12,7,14,no change,-17.47,-7.55,-9.91
+SPRINT,KOMET selumetinib,12,7,14,20% growth,-14.67,-3.61,-11.06
+SPRINT,KOMET selumetinib,12,7,14,"first group no change, second same as scanned",-17.47,-9.41,-8.06
+SPRINT,KOMET selumetinib,12,7,14,"first group same as scanned, second no change",-20.31,-7.55,-12.76
+SPRINT,KOMET selumetinib,16,9,19,same as scanned,-22.08,-13.65,-8.43
+SPRINT,KOMET selumetinib,16,9,19,half the change of scanned,-20.09,-11.82,-8.27
+SPRINT,KOMET selumetinib,16,9,19,no change,-18.11,-10.0,-8.11
+SPRINT,KOMET selumetinib,16,9,19,20% growth,-14.51,-4.65,-9.86
+SPRINT,KOMET selumetinib,16,9,19,"first group no change, second same as scanned",-18.11,-13.65,-4.46
+SPRINT,KOMET selumetinib,16,9,19,"first group same as scanned, second no change",-22.08,-10.0,-12.08
+SPRINT,KOMET selumetinib,20,13,19,same as scanned,-22.16,-13.83,-8.33
+SPRINT,KOMET selumetinib,20,13,19,half the change of scanned,-19.28,-11.98,-7.3
+SPRINT,KOMET selumetinib,20,13,19,no change,-16.4,-10.13,-6.27
+SPRINT,KOMET selumetinib,20,13,19,20% growth,-11.2,-4.78,-6.42
+SPRINT,KOMET selumetinib,20,13,19,"first group no change, second same as scanned",-16.4,-13.83,-2.57
+SPRINT,KOMET selumetinib,20,13,19,"first group same as scanned, second no change",-22.16,-10.13,-12.03
+SPRINT,KOMET selumetinib,24,16,21,same as scanned,-24.54,-14.64,-9.9
+SPRINT,KOMET selumetinib,24,16,21,half the change of scanned,-20.61,-12.47,-8.14
+SPRINT,KOMET selumetinib,24,16,21,no change,-16.69,-10.31,-6.38
+SPRINT,KOMET selumetinib,24,16,21,20% growth,-10.29,-4.39,-5.89
+SPRINT,KOMET selumetinib,24,16,21,"first group no change, second same as scanned",-16.69,-14.64,-2.05
+SPRINT,KOMET selumetinib,24,16,21,"first group same as scanned, second no change",-24.54,-10.31,-14.23
+KOMET selumetinib,KOMET placebo,4,7,4,same as scanned,-7.76,3.29,-11.05
+KOMET selumetinib,KOMET placebo,4,7,4,half the change of scanned,-7.38,3.2,-10.58
+KOMET selumetinib,KOMET placebo,4,7,4,no change,-6.99,3.11,-10.11
+KOMET selumetinib,KOMET placebo,4,7,4,20% growth,-5.02,4.19,-9.22
+KOMET selumetinib,KOMET placebo,4,7,4,"first group no change, second same as scanned",-6.99,3.29,-10.28
+KOMET selumetinib,KOMET placebo,4,7,4,"first group same as scanned, second no change",-7.76,3.11,-10.87
+KOMET selumetinib,KOMET placebo,8,11,6,same as scanned,-8.81,2.91,-11.72
+KOMET selumetinib,KOMET placebo,8,11,6,half the change of scanned,-8.13,2.79,-10.92
+KOMET selumetinib,KOMET placebo,8,11,6,no change,-7.45,2.67,-10.12
+KOMET selumetinib,KOMET placebo,8,11,6,20% growth,-4.35,4.3,-8.64
+KOMET selumetinib,KOMET placebo,8,11,6,"first group no change, second same as scanned",-7.45,2.91,-10.36
+KOMET selumetinib,KOMET placebo,8,11,6,"first group same as scanned, second no change",-8.81,2.67,-11.48
+KOMET selumetinib,KOMET placebo,12,14,11,same as scanned,-9.41,-0.86,-8.55
+KOMET selumetinib,KOMET placebo,12,14,11,half the change of scanned,-8.48,-0.8,-7.69
+KOMET selumetinib,KOMET placebo,12,14,11,no change,-7.55,-0.73,-6.82
+KOMET selumetinib,KOMET placebo,12,14,11,20% growth,-3.61,2.24,-5.85
+KOMET selumetinib,KOMET placebo,12,14,11,"first group no change, second same as scanned",-7.55,-0.86,-6.69
+KOMET selumetinib,KOMET placebo,12,14,11,"first group same as scanned, second no change",-9.41,-0.73,-8.68

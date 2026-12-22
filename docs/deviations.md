@@ -13,6 +13,10 @@
 | Grid of confirmation rules and windows | Timing of confirmed response from published swimmer and spider plots | Serial participant-level volumes were not available for most trials |
 | ReNeu as one sensitivity analysis | ReNeu, NF106 and three further selumetinib trials included | Same-protocol comparisons of age groups and readers were available |
 
-Analyses added after the protocol: the paired analysis of three reads in SPRINT; the final KOMET data cut-off; predictions for KOMET with a two-way sensitivity grid; mean volume change by visit; best reduction within 12 cycles; the effect of a 5-point shift around the 20% threshold.
+Analyses added after the protocol: the paired analysis of three reads in SPRINT, with separation of the 20% threshold from confirmation; the final KOMET data cutoff; confirmed response at cycles 12, 16, and 24; predictions for KOMET at the same cycles; mean volume change by visit, with assumptions for participants without a scan; relative risks and the 10% to 20% band in KOMET; response by region and after crossover in KOMET.
 
-Correction made during validation: in an earlier analysis file, the first scan with a reduction of at least 20% was used as the onset of response in the NCI adult trial. The analysis now uses the first scan of the response that was later confirmed. This reproduces the published median (12 cycles) and range (4 to 54). Onset by cycle 12 changed from 15 to 13 of 21 responses.
+Corrections made during validation:
+
+1. In an early analysis file, the first scan with a reduction of at least 20% was used as the onset of response in the NCI adult trial. The analysis now uses the first scan of the response that was later confirmed. This reproduces the published median (12 cycles) and range (4 to 54). Onset by cycle 12 changed from 15 to 13 of 21 responses.
+2. The last KOMET response was first assigned an onset of about 22 months from the primary swimmer plot. The final time-to-response curve places it at about 18 months (cycle 20). The number of responses (17) is unchanged.
+3. SPRINT phase 1 was first excluded as superseded by phase 2. It enrolled a separate cohort of 24 children and is now included for context.

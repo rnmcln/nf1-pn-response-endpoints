@@ -41,14 +41,27 @@ r = pd.read_csv(dig / "reneu_swimmer_vector.csv").dropna(subset=["onset_confirme
 r = r[r.best_confirmed_response_treatment_phase.str.contains("PR", na=False)]
 for c, lab in (("child", "ReNeu children"), ("adult", "ReNeu adults")):
     days = r[r.cohort.str.startswith(c)].onset_confirmed_PR_day
-    dug = int((days <= 12 * 28 + 28).sum())
+    # nearest scheduled scan: days 127, 239, 351, 463, 575, 665; the midpoint between cycles 12 and 16 is day 407
+    dug = int((days <= 407).sum())
     rp = int(o[(o.cohort == lab) & (o.after_cycles <= 12)].n_onset.sum())
-    check(f"{lab}: onset by cycle 12, swimmer plot {dug} and published table {rp}", abs(dug - rp) <= 1)
+    check(f"{lab}: onset by cycle 12, swimmer plot {dug} and published table {rp}", dug == rp)
 h = pd.read_csv(rep / "best_change_histograms.csv")
 sums = h.groupby(["cohort", "assessor", "period"])["count"].sum().tolist()
 check(f"histogram counts {sums}", sorted(sums) == [48, 48, 65, 65, 65, 71])
 q = pd.read_csv(rep / "search_pubmed_screening.csv")
-check("82 screened records, 8 trials included", len(q) == 82 and (q.decision == "included").sum() == 8)
+check("82 screened records, 9 reports of included trials", len(q) == 82 and (q.decision == "included").sum() == 9)
+g = pd.read_csv(rep / "komet_region.csv")
+check("KOMET regions sum to 14/71 and 4/74", [int(g[c].sum()) for c in ("x_sel", "n_sel", "x_pbo", "n_pbo")] == [14, 71, 4, 74])
+cx = pd.read_csv(rep / "sprint_category_crosstab.csv")
+check("SPRINT category table reproduces 33 and 22", int(cx.nci_confirmed_pr.sum()) == 33 and int(cx.iloc[0, 1:5].sum()) == 22)
+b = pd.read_csv(rep / "confirmed_by_cycle.csv").set_index(["study", "population", "cycles"]).x
+for c, lab in (("child", "children"), ("adult", "adults")):
+    conf = r[r.cohort.str.startswith(c)].PR_confirmed_day
+    check(f"ReNeu {lab}: confirmed response by cycle 12 and 16 match the participant plot",
+          [int((conf <= 407).sum()), int((conf <= 519).sum())] == [b["ReNeu", lab, 12], b["ReNeu", lab, 16]])
+kc = pd.read_csv(dig / "komet_swimmer_lancet_vector.csv")
+kc = kc[kc.best_response_category == "confirmed_response"].response_confirmed_months.dropna()
+check("KOMET: 10 responses confirmed by cycle 12 in the swimmer plot", int((kc <= 12.9).sum()) == 10)
 nf = pd.read_csv(rep / "nf106_patient_volumes.csv")
 check("NF106: 19 participants", len(nf) == 19)
 raise SystemExit(1 if fails else 0)

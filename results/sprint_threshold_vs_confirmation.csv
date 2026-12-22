@@ -1,0 +1,2 @@
+definition,both,nci_only,central_only,neither,diff_pp,lo,hi,p_mcnemar,nci_only_confirmed_central_unconfirmed,nci_only_confirmed_central_stable
+reduction of at least 20% on any scan,26,11,1,12,20.0,6.7671,32.1836,0.0063,3,9

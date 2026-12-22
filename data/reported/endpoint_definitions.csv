@@ -1,0 +1,9 @@
+characteristic,SPRINT,NCI adult trial,KOMET,ReNeu,NF106,Korean phase 2,Chinese and Japanese phase 1
+Response onset,First scan with a reduction of at least 20%,Same,Same,Same,Same,Same,Same
+Confirming scan,"Later volumetric scan, 3 to 6 months after onset","Next restaging scan, at least 3 months later; no upper limit stated","Consecutive scan, 3 to 6 months after onset","Consecutive scan, 2 to 6 months after onset",Response lasting at least 4 weeks (EMA report),Response lasting at least 4 weeks,"Consecutive scan, 3 to 6 months after onset"
+Missed scan between onset and confirmation,Not stated,Permitted in practice (participant 29),Not stated,Not stated,Not stated,Not stated,Not stated
+Scans during treatment interruption,Not stated,Not stated,"Excluded after 28 days of interruption, until 28 days after restart",Not stated,Not stated,Not stated,Not stated
+Scans after stopping treatment,Excluded,Not stated,Excluded,Treatment phase only,Not stated,Not stated,Not stated
+Observation period,"To data cutoff, 29 Jun 2018; at least 24 cycles of potential follow-up","To data cutoff, 30 Apr 2022; up to 78 cycles","Primary: end of cycle 16. Final: data cutoff, 17 Mar 2025; last participant had completed cycle 24",24-cycle treatment phase,"Up to 24 cycles, with stopping rules at cycles 8 and 12",Up to 26 cycles,"Chinese: data cutoff, 15 Aug 2023. Japanese: final data cutoff"
+Reader,One NCI reader; two later central reviews,NCI volumetric analysis,Independent central review,"Two central readers, third reader for adjudication",One NCI reader,Institutional image analysts,Chinese: investigator and central review. Japanese: central review
+Denominator,All treated (50),All treated (33),All randomised (71 and 74),"All treated (56 children, 58 adults)",All treated (19),Per protocol (89 of 90 enrolled),All treated (Chinese 16 and 16; Japanese 12)

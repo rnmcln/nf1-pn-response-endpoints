@@ -1,0 +1,5 @@
+central_first_review,nci_confirmed_pr,nci_unconfirmed_pr,nci_stable,nci_not_evaluable,source
+confirmed PR,21,1,0,0,EMA/549867/2021 Table 37
+unconfirmed PR,3,1,1,0,EMA/549867/2021 Table 37
+stable,9,2,10,0,EMA/549867/2021 Table 37
+not evaluable,0,0,0,2,EMA/549867/2021 Table 37

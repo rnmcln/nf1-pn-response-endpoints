@@ -1,4 +1,4 @@
-read_1,read_2,both,read1_only,read2_only,neither,pct_1,pct_2,diff_pp,lo,hi,p_mcnemar,agreement,agreement_pct,kappa,kappa_lo,kappa_hi
-NCI reader,first central review,21,12,1,16,66.0,44.0,22.0,8.3486,34.1453,0.0034,37,74.0,0.4992,0.2866,0.7118
-NCI reader,average of two central reviews,20,13,2,15,66.0,44.0,22.0,7.2144,35.1438,0.0074,35,70.0,0.4222,0.1995,0.6449
-first central review,second central review,18,4,2,26,44.0,40.0,4.0,-6.0943,13.9117,0.6875,44,88.0,0.7541,0.5703,0.9379
+read_1,read_2,both,read1_only,read2_only,neither,pct_1,pct_2,diff_pp,lo,hi,p_mcnemar,agreement,agreement_pct,positive_agreement_pct,negative_agreement_pct,kappa,kappa_lo,kappa_hi
+NCI reader,first central review,21,12,1,16,66.0,44.0,22.0,8.3486,34.1453,0.0034,37,74.0,76.3636,71.1111,0.4992,0.2866,0.7118
+NCI reader,average of two central reviews,20,13,2,15,66.0,44.0,22.0,7.2144,35.1438,0.0074,35,70.0,72.7273,66.6667,0.4222,0.1995,0.6449
+first central review,second central review,18,4,2,26,44.0,40.0,4.0,-6.0943,13.9117,0.6875,44,88.0,85.7143,89.6552,0.7541,0.5703,0.9379

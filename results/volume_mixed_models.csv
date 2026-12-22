@@ -1,0 +1,13 @@
+study,group,after_cycles,n,ls_mean,se,lo,hi
+KOMET,selumetinib,4,64,-9.08,1.59,-12.2,-5.96
+KOMET,selumetinib,8,60,-10.28,2.24,-14.67,-5.89
+KOMET,selumetinib,12,51,-11.44,2.86,-17.05,-5.83
+KOMET,placebo,4,70,2.22,1.48,-0.68,5.12
+KOMET,placebo,8,67,1.28,2.11,-2.86,5.42
+KOMET,placebo,12,53,-0.74,2.71,-6.05,4.57
+ReNeu,children and adults,4,102,-12.98,2.3,-17.49,-8.47
+ReNeu,children and adults,8,91,-15.77,3.1,-21.85,-9.69
+ReNeu,children and adults,12,74,-21.06,3.1,-27.14,-14.98
+ReNeu,children and adults,16,69,-23.94,3.4,-30.6,-17.28
+ReNeu,children and adults,20,64,-27.3,3.2,-33.57,-21.03
+ReNeu,children and adults,24,64,-32.46,3.3,-38.93,-25.99
