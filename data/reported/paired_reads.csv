@@ -1,0 +1,4 @@
+study,population,read_1,read_2,both,read1_only,read2_only,neither,n,source,page
+SPRINT,children,NCI reader,first central review,21,12,1,16,50,EMA/549867/2021 Table 37,106
+SPRINT,children,NCI reader,average of two central reviews,20,13,2,15,50,EMA/549867/2021 Table 36,106
+SPRINT,children,first central review,second central review,18,4,2,26,50,EMA/549867/2021 Table 35,104

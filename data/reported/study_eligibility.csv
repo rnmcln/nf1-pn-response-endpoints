@@ -1,0 +1,23 @@
+study,registration,agent,population,design,decision,role_or_reason
+SPRINT phase 2 stratum 1,NCT01362803,selumetinib,children 2-18 y,single arm phase 2,included,main comparison
+NCI adult trial,NCT02407405,selumetinib,adults,single arm phase 2,included,main comparison
+KOMET,NCT04924608,selumetinib,adults,randomised placebo-controlled phase 3,included,main comparison
+ReNeu,NCT03962543,mirdametinib,children and adults,single arm phase 2b,included,main comparison (second agent)
+NF106,NCT02096471,mirdametinib,16-39 y,single arm phase 2,included,main comparison (second agent)
+Korean phase 2,KCT0003700,selumetinib,children and adults,single arm phase 2,included,external comparison: both age groups in one protocol; institutional reader
+Chinese phase 1,NCT04590235,selumetinib,children and adults,single arm phase 1,included,external comparison: both age groups and both reader types in one protocol
+Japanese phase 1,NCT04495127,selumetinib,children,single arm phase 1,included,external comparison: central review only
+SPRINT phase 1,NCT01362803,selumetinib,children,dose finding,excluded,superseded by phase 2; no second read
+SPRINT phase 2 stratum 2,NCT01362803,selumetinib,children,single arm phase 2,excluded,asymptomatic tumours
+SPRINKLE,NCT05309668,selumetinib granules,children 1-6 y,single arm phase 1/2,excluded,pharmacokinetic and safety primary endpoints; different formulation
+Food-effect study,NCT05101148,selumetinib,adolescents,phase 1,excluded,no eligible response endpoint
+TRAM-01 and NCT02124772,NCT03363217; NCT02124772,trametinib,children,single arm,excluded,other agent
+Trametinib in adults,NCT03741101,trametinib,adults,single arm phase 2,excluded,other agent
+Binimetinib NF108,NCT03231306,binimetinib,children and adults,single arm phase 2,excluded,other agent
+Cabozantinib NF105,NCT02101736,cabozantinib,children and adults,single arm phase 2,excluded,other agent
+Luvometinib phase 1/2 and phase 3,NCT04954001; NCT05913037,luvometinib,children and adults,phase 1/2 and phase 3,excluded,other agent
+Tunlametinib phase 2a,not identified in the registry search,tunlametinib,adults,single arm phase 2a,excluded,other agent
+PAS-004; TQ-B3234; cabozantinib plus selumetinib,NCT06961565; NCT07407803; NCT06502171,other,adults and children,phase 1 to 3,excluded,other agent or combination; no results
+Selumetinib trials without eligible results,NCT03326388; NCT06188741; NCT06763315; NCT05825365; NCT03109301,selumetinib,various,phase 2,excluded,"no results for the approved schedule, not yet reported, or withdrawn"
+Observational and access programmes,NCT03259633; NCT03975829; NCT04879160; NCT05028166; NCT05683678; NCT05891847; NCT06175637; NCT06360406; NCT07888517,selumetinib or mirdametinib,various,non-trial or rollover,excluded,not a prospective response trial
+Other registry records,NCT03649165; NCT06104488; NCT07024394; NCT07850635,various,various,various,excluded,"healthy volunteers, other tumours, follow-up study, or not yet recruiting"

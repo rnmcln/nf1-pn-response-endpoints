@@ -1,0 +1,28 @@
+cohort,drug,population,reader,after_cycles,n,mean,sd,median,min,max,mean_lo,mean_hi
+SPRINT,selumetinib,children,NCI,4,48,-14.27,7.81,-14.31,-27.0,5.2,-16.54,-12.0
+SPRINT,selumetinib,children,NCI,8,45,-17.59,10.9,-20.21,-37.5,6.8,-20.86,-14.32
+SPRINT,selumetinib,children,NCI,12,43,-20.31,12.37,-22.39,-38.9,17.1,-24.12,-16.5
+SPRINT,selumetinib,children,NCI,16,41,-22.08,14.54,-25.32,-45.9,18.5,-26.67,-17.49
+SPRINT,selumetinib,children,NCI,20,37,-22.16,16.18,-26.35,-50.0,30.4,-27.55,-16.77
+SPRINT,selumetinib,children,NCI,24,34,-24.54,10.85,-26.4,-50.6,0.0,-28.32,-20.76
+KOMET selumetinib,selumetinib,adults,central,4,64,-7.76,12.74,-9.88,-32.7,28.5,-10.94,-4.58
+KOMET selumetinib,selumetinib,adults,central,8,60,-8.81,15.78,-10.58,-41.5,47.6,-12.89,-4.73
+KOMET selumetinib,selumetinib,adults,central,12,57,-9.41,21.71,-13.15,-50.7,90.3,-15.17,-3.65
+KOMET selumetinib,selumetinib,adults,central,16,52,-13.65,18.3,-15.0,-58.1,27.6,-18.74,-8.56
+KOMET selumetinib,selumetinib,adults,central,20,52,-13.83,18.01,-12.0,-59.0,31.0,-18.84,-8.82
+KOMET selumetinib,selumetinib,adults,central,24,50,-14.64,18.68,-13.93,-56.0,23.0,-19.95,-9.33
+KOMET placebo,placebo,adults,central,4,70,3.29,9.26,2.29,-18.8,38.6,1.08,5.5
+KOMET placebo,placebo,adults,central,8,68,2.91,15.14,2.19,-31.0,71.3,-0.76,6.58
+KOMET placebo,placebo,adults,central,12,63,-0.86,13.16,0.0,-42.2,28.0,-4.17,2.45
+ReNeu children,mirdametinib,children,central,4,53,-12.9,21.98,-9.6,-66.0,48.0,-18.96,-6.84
+ReNeu children,mirdametinib,children,central,8,48,-17.1,27.43,-14.9,-79.0,49.0,-25.06,-9.14
+ReNeu children,mirdametinib,children,central,12,39,-29.4,22.48,-31.5,-77.0,21.0,-36.69,-22.11
+ReNeu children,mirdametinib,children,central,16,38,-28.2,28.52,-29.6,-83.0,27.0,-37.57,-18.83
+ReNeu children,mirdametinib,children,central,20,34,-32.3,23.85,-30.9,-81.0,15.0,-40.62,-23.98
+ReNeu children,mirdametinib,children,central,24,36,-33.5,28.21,-38.7,-82.0,40.0,-43.04,-23.96
+ReNeu adults,mirdametinib,adults,central,4,49,-12.8,20.29,-10.1,-67.0,40.0,-18.63,-6.97
+ReNeu adults,mirdametinib,adults,central,8,43,-17.4,24.65,-11.9,-73.0,28.0,-24.99,-9.81
+ReNeu adults,mirdametinib,adults,central,12,35,-19.7,26.32,-16.9,-67.0,48.0,-28.74,-10.66
+ReNeu adults,mirdametinib,adults,central,16,31,-27.9,24.95,-31.3,-77.0,15.0,-37.05,-18.75
+ReNeu adults,mirdametinib,adults,central,20,30,-32.0,26.88,-32.5,-90.0,22.0,-42.04,-21.96
+ReNeu adults,mirdametinib,adults,central,24,28,-37.6,24.93,-43.0,-79.0,13.0,-47.27,-27.93

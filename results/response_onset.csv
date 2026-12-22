@@ -1,0 +1,31 @@
+cohort,after_cycles,n_onset,n_responders,n_analysed,cumulative
+SPRINT,4,14,33,50,14
+SPRINT,8,10,33,50,24
+SPRINT,12,8,33,50,32
+SPRINT,16,0,33,50,32
+SPRINT,20,1,33,50,33
+SPRINT,24,0,33,50,33
+ReNeu children,4,13,29,56,13
+ReNeu children,8,5,29,56,18
+ReNeu children,12,6,29,56,24
+ReNeu children,16,3,29,56,27
+ReNeu children,20,2,29,56,29
+ReNeu children,24,0,29,56,29
+ReNeu adults,4,11,24,58,11
+ReNeu adults,8,2,24,58,13
+ReNeu adults,12,4,24,58,17
+ReNeu adults,16,3,24,58,20
+ReNeu adults,20,4,24,58,24
+ReNeu adults,24,0,24,58,24
+NCI adult trial,4,3,21,33,3
+NCI adult trial,8,7,21,33,10
+NCI adult trial,12,3,21,33,13
+NCI adult trial,16,3,21,33,16
+NCI adult trial,20,1,21,33,17
+NCI adult trial,24,3,21,33,20
+NCI adult trial,54,1,21,33,21
+KOMET,4,8,17,71,8
+KOMET,8,2,17,71,10
+KOMET,12,4,17,71,14
+KOMET,16,2,17,71,16
+KOMET,24,1,17,71,17

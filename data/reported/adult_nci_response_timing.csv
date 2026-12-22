@@ -1,0 +1,22 @@
+participant,onset_cycles,confirmed_cycles,note
+1,24,30,value of -20.4 at cycle 12 not sustained at cycle 16
+2,24,30,
+3,20,24,
+4,8,12,
+6,8,12,
+7,16,20,isolated reduction near -21 at cycle 8 not confirmed at cycle 12
+9,16,20,value at cycle 16 lies at the threshold (-20.0); published swimmer plot marks a response
+12,8,12,
+13,12,16,
+14,8,12,
+15,54,60,isolated reduction near -20.3 at cycle 20 not confirmed at cycle 24
+19,4,8,
+21,16,20,
+22,8,12,
+23,24,30,scans missing at cycles 16 and 20
+26,12,16,
+28,12,16,scans missing at cycles 4 and 8
+29,4,12,text and swimmer plot give onset at cycle 4 with a missed scan at cycle 8; the spider plot shows -11.9 at cycle 4 and would give 12 and 16
+30,4,8,
+32,8,12,
+34,8,12,

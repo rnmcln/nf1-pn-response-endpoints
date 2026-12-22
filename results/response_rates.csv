@@ -1,0 +1,20 @@
+study,drug,population,reader,reader_class,x,n,window,source,pct,lo,hi
+SPRINT,selumetinib,children,NCI reader,investigator,33,50,any time to 29 Jun 2018,EMA/549867/2021 p123,66.0,51.23,78.79
+SPRINT,selumetinib,children,first central review,central,22,50,any time to 29 Jun 2018,EMA/549867/2021 p103,44.0,29.99,58.75
+SPRINT,selumetinib,children,second central review,central,20,50,any time to 29 Jun 2018,EMA/549867/2021 p103,40.0,26.41,54.82
+NCI adult trial,selumetinib,adults,NCI volumetric analysis,investigator,21,33,any time to 30 Apr 2022,Gross 2025 p4,63.64,45.12,79.6
+KOMET,selumetinib,adults,central review,central,14,71,confirmed by end of cycle 16,EMEA/H/C/005244/X/0018/G Table 18,19.72,11.22,30.86
+KOMET final,selumetinib,adults,central review,central,17,71,any time to 17 Mar 2025,G-BA dossier selumetinib Annex 4-I Table 14.2.4.1,23.94,14.61,35.54
+KOMET placebo,placebo,adults,central review,central,4,74,confirmed by end of cycle 16,EMEA/H/C/005244/X/0018/G Table 18,5.41,1.49,13.27
+Chinese phase 1,selumetinib,children,investigator,investigator,13,16,any time to 15 Aug 2023,EMA/24179/2025 p21,81.25,54.35,95.95
+Chinese phase 1,selumetinib,children,central review,central,10,16,any time to 15 Aug 2023,EMA/24179/2025 p21,62.5,35.43,84.8
+Chinese phase 1,selumetinib,adults,investigator,investigator,6,16,any time to 15 Aug 2023,EMEA/H/C/005244/X/0018/G Table 30,37.5,15.2,64.57
+Chinese phase 1,selumetinib,adults,central review,central,5,16,any time to 15 Aug 2023,EMEA/H/C/005244/X/0018/G Table 30,31.25,11.02,58.66
+Japanese phase 1,selumetinib,children,central review,central,6,12,any time to final cut-off,EMA/24181/2025 p16,50.0,21.09,78.91
+Korean phase 2,selumetinib,children,institutional analysts,investigator,55,59,any time to Jan 2023,Kim 2024 Results,93.22,83.54,98.12
+Korean phase 2,selumetinib,adults,institutional analysts,investigator,26,30,any time to Jan 2023,Kim 2024 Results,86.67,69.28,96.24
+ReNeu,mirdametinib,children,central review,central,29,56,24-cycle treatment phase,EMA/CHMP/86925/2025 Table 21,51.79,38.03,65.34
+ReNeu,mirdametinib,adults,central review,central,24,58,24-cycle treatment phase,EMA/CHMP/86925/2025 Table 21,41.38,28.6,55.07
+ReNeu extended,mirdametinib,children,central review,central,31,56,any time to 12 Jun 2024,EMA/CHMP/86925/2025 p95,55.36,41.47,68.66
+ReNeu extended,mirdametinib,adults,central review,central,27,58,any time to 12 Jun 2024,EMA/CHMP/86925/2025 p95,46.55,33.34,60.13
+NF106,mirdametinib,16 to 39 years,NCI reader,investigator,6,19,confirmed any time,EMA/CHMP/86925/2025 Table 31,31.58,12.58,56.55

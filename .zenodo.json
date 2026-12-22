@@ -1,0 +1,8 @@
+{
+  "title": "Data and code: response assessment in trials of selumetinib and mirdametinib for NF1 plexiform neurofibroma",
+  "description": "<p>Extracted values, digitised plot data, analysis code and figures for a re-analysis of published trials of selumetinib and mirdametinib in plexiform neurofibroma associated with neurofibromatosis type 1. The analysis compares response rates by reader, response window, volumetric threshold and age group.</p>",
+  "upload_type": "software",
+  "creators": [{"name": "Lawson McLean, Aaron", "orcid": "0000-0001-5528-6905", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"}],
+  "license": "MIT",
+  "keywords": ["neurofibromatosis type 1", "plexiform neurofibroma", "selumetinib", "mirdametinib", "objective response rate", "independent central review"]
+}

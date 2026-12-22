@@ -1,0 +1,19 @@
+cohort,assessor,period,placement,n,median,mean,n_ge20,n_15_to_20,n_20_to_25
+KOMET placebo,central review,randomised period (to cycle 12),upper edge,71,0.0,-0.63,4,4,3
+KOMET placebo,central review,randomised period (to cycle 12),midpoint,71,-2.5,-3.13,4,4,3
+KOMET placebo,central review,randomised period (to cycle 12),lower edge,71,-5.0,-5.63,4,4,3
+KOMET selumetinib,central review,randomised period (to cycle 12),upper edge,65,-10.0,-11.54,17,11,8
+KOMET selumetinib,central review,randomised period (to cycle 12),midpoint,65,-12.5,-14.04,17,11,8
+KOMET selumetinib,central review,randomised period (to cycle 12),lower edge,65,-15.0,-16.54,17,11,8
+KOMET selumetinib,central review,to final data cut-off,upper edge,65,-15.0,-15.54,23,15,7
+KOMET selumetinib,central review,to final data cut-off,midpoint,65,-17.5,-18.04,23,15,7
+KOMET selumetinib,central review,to final data cut-off,lower edge,65,-20.0,-20.54,23,15,7
+KOMET selumetinib,central review,to primary data cut-off,upper edge,65,-15.0,-13.85,20,15,8
+KOMET selumetinib,central review,to primary data cut-off,midpoint,65,-17.5,-16.35,20,15,8
+KOMET selumetinib,central review,to primary data cut-off,lower edge,65,-20.0,-18.85,20,15,8
+SPRINT,NCI reader,any time (DCO 2018),upper edge,48,-25.0,-22.81,37,2,10
+SPRINT,NCI reader,any time (DCO 2018),midpoint,48,-27.5,-25.31,37,2,10
+SPRINT,NCI reader,any time (DCO 2018),lower edge,48,-30.0,-27.81,37,2,10
+SPRINT,first central review,any time (DCO 2018),upper edge,48,-20.0,-20.94,27,9,6
+SPRINT,first central review,any time (DCO 2018),midpoint,48,-22.5,-23.44,27,9,6
+SPRINT,first central review,any time (DCO 2018),lower edge,48,-25.0,-25.94,27,9,6

@@ -1,0 +1,28 @@
+cohort,drug,population,reader,after_cycles,n,mean,sd,median,min,max,source
+SPRINT,selumetinib,children,NCI,4,48,-14.27,7.808,-14.31,-27.0,5.2,G-BA dossier selumetinib 2023 Table 4-55
+SPRINT,selumetinib,children,NCI,8,45,-17.59,10.900,-20.21,-37.5,6.8,G-BA dossier selumetinib 2023 Table 4-55
+SPRINT,selumetinib,children,NCI,12,43,-20.31,12.371,-22.39,-38.9,17.1,G-BA dossier selumetinib 2023 Table 4-55
+SPRINT,selumetinib,children,NCI,16,41,-22.08,14.542,-25.32,-45.9,18.5,G-BA dossier selumetinib 2023 Table 4-55
+SPRINT,selumetinib,children,NCI,20,37,-22.16,16.179,-26.35,-50.0,30.4,G-BA dossier selumetinib 2023 Table 4-55
+SPRINT,selumetinib,children,NCI,24,34,-24.54,10.846,-26.40,-50.6,0.0,G-BA dossier selumetinib 2023 Table 4-55
+KOMET selumetinib,selumetinib,adults,central,4,64,-7.76,12.739,-9.88,-32.7,28.5,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET selumetinib,selumetinib,adults,central,8,60,-8.81,15.785,-10.58,-41.5,47.6,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET selumetinib,selumetinib,adults,central,12,57,-9.41,21.710,-13.15,-50.7,90.3,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET selumetinib,selumetinib,adults,central,16,52,-13.65,18.299,-15.00,-58.1,27.6,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET selumetinib,selumetinib,adults,central,20,52,-13.83,18.008,-12.00,-59.0,31.0,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET selumetinib,selumetinib,adults,central,24,50,-14.64,18.677,-13.93,-56.0,23.0,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET placebo,placebo,adults,central,4,70,3.29,9.263,2.29,-18.8,38.6,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET placebo,placebo,adults,central,8,68,2.91,15.145,2.19,-31.0,71.3,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+KOMET placebo,placebo,adults,central,12,63,-0.86,13.155,0.00,-42.2,28.0,G-BA dossier selumetinib Annex 4-I Table 14.2.1.2
+ReNeu children,mirdametinib,children,central,4,53,-12.9,21.98,-9.6,-66,48,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu children,mirdametinib,children,central,8,48,-17.1,27.43,-14.9,-79,49,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu children,mirdametinib,children,central,12,39,-29.4,22.48,-31.5,-77,21,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu children,mirdametinib,children,central,16,38,-28.2,28.52,-29.6,-83,27,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu children,mirdametinib,children,central,20,34,-32.3,23.85,-30.9,-81,15,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu children,mirdametinib,children,central,24,36,-33.5,28.21,-38.7,-82,40,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,4,49,-12.8,20.29,-10.1,-67,40,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,8,43,-17.4,24.65,-11.9,-73,28,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,12,35,-19.7,26.32,-16.9,-67,48,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,16,31,-27.9,24.95,-31.3,-77,15,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,20,30,-32.0,26.88,-32.5,-90,22,G-BA dossier mirdametinib Annex 4-G Table 7
+ReNeu adults,mirdametinib,adults,central,24,28,-37.6,24.93,-43.0,-79,13,G-BA dossier mirdametinib Annex 4-G Table 7

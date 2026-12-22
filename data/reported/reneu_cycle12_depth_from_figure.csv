@@ -1,0 +1,5 @@
+population,reader,n_at_visit,n_ge40,n_ge50,source
+adults,A,35,8,7,Moertel 2025 data supplement Figure S2 (visual count; approximate)
+adults,B,35,7,5,Moertel 2025 data supplement Figure S2 (visual count; approximate)
+children,A,39,10,6,Moertel 2025 data supplement Figure S2 (visual count; approximate)
+children,B,39,8,6,Moertel 2025 data supplement Figure S2 (visual count; approximate)

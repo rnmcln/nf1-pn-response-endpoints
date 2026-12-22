@@ -1,0 +1,7 @@
+cohort,assessor,period,n,ge15,ge20,ge25,pct_ge15,pct_ge20,pct_ge25
+KOMET placebo,central review,randomised period (to cycle 12),74,8,4,1,10.81,5.41,1.35
+KOMET selumetinib,central review,randomised period (to cycle 12),71,28,17,9,39.44,23.94,12.68
+KOMET selumetinib,central review,to final data cut-off,71,38,23,16,53.52,32.39,22.54
+KOMET selumetinib,central review,to primary data cut-off,71,35,20,12,49.3,28.17,16.9
+SPRINT,NCI reader,any time (DCO 2018),50,39,37,27,78.0,74.0,54.0
+SPRINT,first central review,any time (DCO 2018),50,36,27,21,72.0,54.0,42.0

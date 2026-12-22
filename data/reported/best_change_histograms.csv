@@ -1,0 +1,82 @@
+cohort,assessor,period,N_denominator,source,bin_upper,bin_lower,count
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,5,0,2
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,0,-5,3
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-5,-10,2
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-10,-15,2
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-15,-20,2
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-20,-25,10
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-25,-30,7
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-30,-35,11
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-35,-40,6
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-40,-45,2
+SPRINT,NCI reader,any time (DCO 2018),50,EPAR p102 Fig 25,-50,-55,1
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,10,5,1
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,5,0,1
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-5,-10,6
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-10,-15,4
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-15,-20,9
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-20,-25,6
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-25,-30,8
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-30,-35,3
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-35,-40,2
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-40,-45,6
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-45,-50,1
+SPRINT,first central review,any time (DCO 2018),50,EPAR p102 Fig 25,-50,-55,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,25,20,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,20,15,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,15,10,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,10,5,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,5,0,6
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,0,-5,3
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-5,-10,7
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-10,-15,17
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-15,-20,11
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-20,-25,8
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-25,-30,3
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-30,-35,2
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-40,-45,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-45,-50,1
+KOMET selumetinib,central review,randomised period (to cycle 12),71,Lancet appendix p30 Fig S3A,-50,-55,2
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,40,35,1
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,25,20,1
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,15,10,9
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,10,5,2
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,5,0,8
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,0,-5,19
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,-5,-10,17
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,-10,-15,6
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,-15,-20,4
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,-20,-25,3
+KOMET placebo,central review,randomised period (to cycle 12),74,Lancet appendix p31 Fig S3B,-40,-45,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,25,20,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,20,15,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,15,10,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,10,5,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,5,0,4
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,0,-5,2
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-5,-10,8
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-10,-15,12
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-15,-20,15
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-20,-25,8
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-25,-30,4
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-30,-35,2
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-40,-45,2
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-45,-50,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-50,-55,1
+KOMET selumetinib,central review,to primary data cut-off,71,Lancet appendix p32 Fig S3C,-55,-60,2
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,25,20,1
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,15,10,1
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,10,5,1
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,5,0,5
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,0,-5,3
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-5,-10,5
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-10,-15,11
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-15,-20,15
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-20,-25,7
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-25,-30,4
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-30,-35,2
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-35,-40,4
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-40,-45,2
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-45,-50,1
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-50,-55,1
+KOMET selumetinib,central review,to final data cut-off,71,G-BA dossier selumetinib Annex 4-I Figure 14.2.9.6,-55,-60,2

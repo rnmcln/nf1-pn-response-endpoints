@@ -1,0 +1,20 @@
+study,drug,population,reader,reader_class,x,n,window,source
+SPRINT,selumetinib,children,NCI reader,investigator,33,50,any time to 29 Jun 2018,EMA/549867/2021 p123
+SPRINT,selumetinib,children,first central review,central,22,50,any time to 29 Jun 2018,EMA/549867/2021 p103
+SPRINT,selumetinib,children,second central review,central,20,50,any time to 29 Jun 2018,EMA/549867/2021 p103
+NCI adult trial,selumetinib,adults,NCI volumetric analysis,investigator,21,33,any time to 30 Apr 2022,Gross 2025 p4
+KOMET,selumetinib,adults,central review,central,14,71,confirmed by end of cycle 16,EMEA/H/C/005244/X/0018/G Table 18
+KOMET final,selumetinib,adults,central review,central,17,71,any time to 17 Mar 2025,G-BA dossier selumetinib Annex 4-I Table 14.2.4.1
+KOMET placebo,placebo,adults,central review,central,4,74,confirmed by end of cycle 16,EMEA/H/C/005244/X/0018/G Table 18
+Chinese phase 1,selumetinib,children,investigator,investigator,13,16,any time to 15 Aug 2023,EMA/24179/2025 p21
+Chinese phase 1,selumetinib,children,central review,central,10,16,any time to 15 Aug 2023,EMA/24179/2025 p21
+Chinese phase 1,selumetinib,adults,investigator,investigator,6,16,any time to 15 Aug 2023,EMEA/H/C/005244/X/0018/G Table 30
+Chinese phase 1,selumetinib,adults,central review,central,5,16,any time to 15 Aug 2023,EMEA/H/C/005244/X/0018/G Table 30
+Japanese phase 1,selumetinib,children,central review,central,6,12,any time to final cut-off,EMA/24181/2025 p16
+Korean phase 2,selumetinib,children,institutional analysts,investigator,55,59,any time to Jan 2023,Kim 2024 Results
+Korean phase 2,selumetinib,adults,institutional analysts,investigator,26,30,any time to Jan 2023,Kim 2024 Results
+ReNeu,mirdametinib,children,central review,central,29,56,24-cycle treatment phase,EMA/CHMP/86925/2025 Table 21
+ReNeu,mirdametinib,adults,central review,central,24,58,24-cycle treatment phase,EMA/CHMP/86925/2025 Table 21
+ReNeu extended,mirdametinib,children,central review,central,31,56,any time to 12 Jun 2024,EMA/CHMP/86925/2025 p95
+ReNeu extended,mirdametinib,adults,central review,central,27,58,any time to 12 Jun 2024,EMA/CHMP/86925/2025 p95
+NF106,mirdametinib,16 to 39 years,NCI reader,investigator,6,19,confirmed any time,EMA/CHMP/86925/2025 Table 31

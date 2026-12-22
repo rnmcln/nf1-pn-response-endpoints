@@ -1,0 +1,14 @@
+quantity,estimate,lo,hi
+reader_pp,22.0,8.9149,34.5167
+window_pp,4.2254,1.1961,10.7775
+remainder_pp,20.0563,2.7645,35.9231
+total_pp,46.2817,29.0687,60.47
+reader_share_log,33.562,12.8102,68.1623
+window_share_log,16.0711,4.9614,38.1912
+remainder_share_log,50.3669,9.6545,73.6933
+reader_share_abs,47.535,21.3336,77.5256
+window_share_abs,9.1296,2.6161,25.64
+remainder_share_abs,43.3354,7.7571,69.7963
+reader_ratio,0.6667,0.4995,0.8527
+window_ratio,0.8235,0.5995,0.9478
+remainder_ratio,0.5442,0.3294,0.919

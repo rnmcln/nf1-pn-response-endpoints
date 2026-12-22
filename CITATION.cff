@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite this repository."
+title: "Data and code: response assessment in trials of selumetinib and mirdametinib for NF1 plexiform neurofibroma"
+type: software
+authors:
+  - family-names: "Lawson McLean"
+    given-names: "Aaron"
+    orcid: "https://orcid.org/0000-0001-5528-6905"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/rnmcln/nf1-pn-response-endpoints"
+keywords: [neurofibromatosis type 1, plexiform neurofibroma, selumetinib, mirdametinib, response rate, central review]
